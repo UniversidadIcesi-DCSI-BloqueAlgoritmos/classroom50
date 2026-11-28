@@ -24,7 +24,8 @@
       },
       "grading": {
         "mode": "off"
-      }
+      },
+      "closed": true
     }
   ]
 }
